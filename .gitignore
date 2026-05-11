@@ -1,0 +1,17 @@
+.vercel
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.turbo/
+.next/
+out/
+.cache/
